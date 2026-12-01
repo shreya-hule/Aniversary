@@ -335,7 +335,7 @@ export default function StageFiveReveal() {
               </h3>
 
               <div className="mt-7 space-y-5 text-left leading-8">
-                <p>Dear Aryan,</p>
+                <p>Dear Heer(Senorita),</p>
                 <p>Some treasures cannot be bought, wrapped, or locked away.</p>
 
                 <p>For me, the greatest treasure is every moment, every laugh, and every little memory we have created together.</p>
@@ -349,7 +349,7 @@ export default function StageFiveReveal() {
 
               <div className="mt-8 border-t border-pink-300/60 pt-7">
                 <p className="font-serif text-2xl font-bold">
-                  10 Years of Us
+                  4.11 Years of Us
                 </p>
                 <p className="mt-2 text-sm italic text-pink-600">
                   My favourite story. My forever person.

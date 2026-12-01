@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Heart, Sparkles } from "lucide-react";
 
-const message = `Ten years ago, I never knew that one person
+const message = `Four years and 11 monthsago, I never knew that one person
 could become such a beautiful part of my life.
 
 Through every laugh, every silly fight,

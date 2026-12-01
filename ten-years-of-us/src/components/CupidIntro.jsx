@@ -19,7 +19,7 @@ export default function CupidIntro({ onContinue }) {
 
         <h1 className="font-serif text-4xl font-bold
           text-pink-700 sm:text-6xl">
-          10 Years of Us
+          4.11 Years of Us..
         </h1>
 
         {!popped && (
@@ -197,7 +197,7 @@ export default function CupidIntro({ onContinue }) {
 
             <h2 className="font-serif text-3xl font-bold
               leading-relaxed text-pink-700 sm:text-5xl">
-              10 years, countless memories,
+              4.11 years, countless memories,
               and a million reasons to love you.
             </h2>
 

@@ -111,7 +111,7 @@ export default function Home() {
 
               <h1 className="font-serif text-5xl font-bold
                 text-pink-700 sm:text-7xl">
-                10 Years of Us
+                4.11 Years of Us
               </h1>
 
               <p className="mt-4 font-serif text-xl

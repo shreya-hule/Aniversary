@@ -1,5 +1,5 @@
+
 import { useRef, useState } from "react";
-import audioSrc from "../audio.mp3";
 import Home from "./pages/Home";
 import MusicPlayer from "./components/MusicPlayer";
 
@@ -12,16 +12,14 @@ function App() {
 
     if (!audio) return;
 
-    if (playing) {
-      audio.pause();
-      setPlaying(false);
-    } else {
+    if (audio.paused) {
       try {
         await audio.play();
-        setPlaying(true);
       } catch (error) {
         console.error("Music could not play:", error);
       }
+    } else {
+      audio.pause();
     }
   };
 
@@ -29,10 +27,9 @@ function App() {
     <>
       <audio
         ref={audioRef}
-        src={audioSrc}
+        src="/music/song.mp3"
         loop
         preload="auto"
-        onEnded={() => setPlaying(false)}
         onPause={() => setPlaying(false)}
         onPlay={() => setPlaying(true)}
       />
