@@ -5,7 +5,7 @@ import { Heart, ChevronLeft, ChevronRight } from "lucide-react";
 
 const memories = [
   {
-    photo: "/photos/new_image.jpeg",
+    photo: "/photos/Heeru/Heer2.jpeg",
     caption: "My favourite smile ❤️",
     title: "My favourite person",
     message:
